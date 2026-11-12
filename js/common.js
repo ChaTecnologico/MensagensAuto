@@ -809,37 +809,37 @@ const MODULOS_DATA = {
         atividade: "Sem atividade" },
       { 
         numero: 2, 
-        titulo: "Questionário PAR-Q", 
+        titulo: "Comportamento Sedentário", 
         atividade: "Teste PAR-Q" },
       {
         numero: 3,
-        titulo: "Comportamento Sedentário",
-        atividade: "Marque o comportamento correto",
+        titulo: "Alimentação Saudável",
+        atividade: "Alimentação saudável",
       },
       {
         numero: 4,
-        titulo: "Alimentação Saudável",
-        atividade: "Alimentação Saudável",
-      },
-      {
-        numero: 5,
         titulo: "Diabetes",
         atividade: "Questionário sobre diabetes",
       },
       {
-        numero: 6,
+        numero: 5,
         titulo: "Pressão Arterial",
         atividade: "Exercício e hipertensão",
       },
       {
+        numero: 6,
+        titulo: "Saúde dos Músculos",
+        atividade: "Quebra-cabeça",
+      },
+      {
         numero: 7,
-        titulo: "Saúde dos ossos e músculos",
+        titulo: "Saúde dos Ossos",
         atividade: "Conhecendo o corpo humano",
       },
       {
         numero: 8,
         titulo: "Envelhecimento Saudável",
-        atividade: "Fórum - O que te motiva?",
+        atividade: "Marque o comportamento correto",
       },
     ],
     turmas: [
