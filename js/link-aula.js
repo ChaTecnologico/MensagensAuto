@@ -91,14 +91,14 @@ const INSTRUCTOR_DATA = [
     modulos: [
       {
         nome: "Desenvolvimento Cognitivo",
-        link: "https://meet.google.com/onw-wbyt-jjz",
+        link: "https://meet.google.com/rew-wdpo-pop",
       },
       {
         nome: "Desenvolvimento Cognitivo - Avançado",
-        link: "https://meet.google.com/onw-wbyt-jjz",
+        link: "https://meet.google.com/rew-wdpo-pop",
       },
       { nome: "Redes Sociais",
-        link: "https://meet.google.com/onw-wbyt-jjz" 
+        link: "https://meet.google.com/rew-wdpo-pop" 
       },
     ],
   },
