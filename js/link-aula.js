@@ -98,7 +98,7 @@ const INSTRUCTOR_DATA = [
         link: "https://meet.google.com/onw-wbyt-jjz",
       },
       { nome: "Redes Sociais",
-        link: "https://meet.google.com/tcx-nbvb-nxt" 
+        link: "https://meet.google.com/onw-wbyt-jjz" 
       },
     ],
   },
@@ -109,15 +109,6 @@ const INSTRUCTOR_DATA = [
         nome: "Crochê",
         link: "https://meet.google.com/tqz-ngvb-hmp" 
       }
-    ],
-  },
-  {
-    nome: "Darlildo Souza",
-    modulos: [
-      {
-        nome: "Cultivo de Plantas",
-        link: "https://meet.google.com/xpi-igcf-rzp",
-      },
     ],
   },
   {
@@ -157,32 +148,11 @@ const INSTRUCTOR_DATA = [
     ],
   },
   {
-    nome: "Layane Ramos",
-    modulos: [
-      {
-        nome: "Ensino das Tecnologias",
-        link: "https://meet.google.com/cqm-jwgq-mck",
-      },
-      {
-        nome: "Ensino das Tecnologias - Avançado",
-        link: "https://meet.google.com/cqm-jwgq-mck",
-      },
-      { 
-        nome: "Ginástica", 
-        link: "https://meet.google.com/zmn-czch-tdz" 
-      },
-      { 
-        nome: "Dança", 
-        link: "https://meet.google.com/zmn-czch-tdz" 
-      },
-    ],
-  },
-  {
     nome: "Ligia Lima",
     modulos: [
       { 
         nome: "Turismo Digital",
-        link: "https://meet.google.com/kaj-pffe-ufo" 
+        link: "https://meet.google.com/qcs-tgjw-obg",
       },
       {
         nome: "Ensino das Tecnologias",
@@ -211,6 +181,10 @@ const INSTRUCTOR_DATA = [
       },
       {
         nome: "Fotografia Digital",
+        link: "https://meet.google.com/hqa-xdtk-srt",
+      },
+      {
+        nome: "Produção de Vídeo",
         link: "https://meet.google.com/hqa-xdtk-srt",
       },
     ],
@@ -280,6 +254,7 @@ function gerarMensagem() {
     "Ginástica": "🏃",
     "Ginástica - Avançado": "🏃",
     "Coral": "🎤",
+    "Produção de Vídeo": "🎬",
     "Ensino das Tecnologias - Avançado": "📱",
     "Desenvolvimento Cognitivo - Avançado": "🧠",
     "Turismo Digital": "🌎",

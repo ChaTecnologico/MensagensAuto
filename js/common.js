@@ -276,7 +276,8 @@ const MODULOS_DATA = {
       { 
         numero: 1, 
         titulo: "Apresentação", 
-        atividade: "Sem atividade" },
+        atividade: "Sem atividade",
+      },
       {
         numero: 2,
         titulo: "Formas Geométricas",
@@ -284,28 +285,36 @@ const MODULOS_DATA = {
       },
       {
         numero: 3,
-        titulo: "Desenhando Rostos",
+        titulo: "Desenhando Flores",
         atividade: "Encontrando rostos",
       },
       { 
         numero: 4, 
-        titulo: "Paisagem", 
-        atividade: "Treinando o olhar" },
+        titulo: "Elementos de Paisagem", 
+        atividade: "Treinando o olhar",
+      },
       {
         numero: 5,
-        titulo: "Iniciação à Pintura",
+        titulo: "Construindo a Paisagem",
+        atividade: "---",
+      },
+      {
+        numero: 6,
+        titulo: "Iniciação à Pintura (Natureza Morta)",
         atividade: "Arte para a vida",
       },
       { 
-        numero: 6, 
-        titulo: "Pintura em Tela", 
-        atividade: "Cores e Formas" },
-      { 
         numero: 7, 
+        titulo: "Pintura em Tela", 
+        atividade: "Cores e Formas",
+      },
+      { 
+        numero: 8, 
         titulo: "Pintura em Telha", 
-        atividade: "Jogo da memória" },
+        atividade: "Jogo da memória",
+      },
       {
-        numero: 8,
+        numero: 9,
         titulo: "Pintura com Café",
         atividade: "Encontre a imagem diferente",
       },
@@ -692,27 +701,27 @@ const MODULOS_DATA = {
       {
         numero: 2,
         titulo: "Transformando Habilidade em Negócio",
-        atividade: "---",
+        atividade: "Identificando oportunidades",
       },
       {
         numero: 3,
         titulo: "Identificando oportunidades",
-        atividade: "---",
+        atividade: "Transformando Habilidade em Negócio",
       },
       {
         numero: 4,
         titulo: "Precificando produtos e serviços",
-        atividade: "---",
+        atividade: "Gasto direto ou gasto indireto?",
       },
       { 
         numero: 5, 
         titulo: "Como quero que meu negócio seja visto?", 
-        atividade: "---?" 
+        atividade: "Identificando os 4 p’s do marketing" 
       },
       {
         numero: 6,
         titulo: "Comunicação profissional e Marketing pessoal",
-        atividade: "---",
+        atividade: "Divulgando o meu Negócio",
       },
       {
         numero: 7,
@@ -942,6 +951,65 @@ const MODULOS_DATA = {
     turmas: [
     ],
   },
+  producaodeVideo: {
+    nome: "Produção de Vídeo",
+    aulas: [
+      { 
+        numero: 1, 
+        titulo: "", 
+        atividade: "Sem atividade"
+      },
+      {
+        numero: 2,
+        titulo: "",
+        atividade: "",
+      },
+      {
+        numero: 3,
+        titulo: "",
+        atividade: "",
+      },
+      {
+        numero: 4,
+        titulo: "",
+        atividade: "",
+      },
+      { 
+        numero: 5, 
+        titulo: "", 
+        atividade: "" 
+      },
+      {
+        numero: 6,
+        titulo: "",
+        atividade: "",
+      },
+      {
+        numero: 7,
+        titulo: "",
+        atividade: "",
+      },
+      {
+        numero: 8,
+        titulo: "",
+        atividade: "",
+      },
+      {
+        numero: 9,
+        titulo: "",
+        atividade: "",
+      },
+    ],
+    turmas: [
+      {
+        tipo: "municipal",
+        numero: "01",
+        data: "29 de Outubro de 2026",
+        horario: "08:30",
+        dia: "QUINTA-FEIRA",
+      },
+    ],
+  },
   redesSociais: {
     nome: "Redes Sociais",
     aulas: [
@@ -1059,7 +1127,7 @@ const MODULOS_DATA = {
       },
       {
         numero: 12,
-        titulo: "Telegram",
+        titulo: "Aplicativos de Conversa: Telegram",
         atividade: "Usando o Telegram",
       },
       {
@@ -1069,19 +1137,18 @@ const MODULOS_DATA = {
       },
       {
         numero: 14,
-        titulo:
-          "ChatGPT",
+        titulo: "ChatGPT",
         atividade: "Perguntas sobre o Chat GPT",
       },
       {
         numero: 15,
         titulo: "Pesquisando na Internet",
-        atividade: "Pesquisas por texto",
+        atividade: "Pesquisando na Internet",
       },
       {
         numero: 16,
         titulo: "YouTube",
-        atividade: "---",
+        atividade: "Pesquisas no Youtube",
       },
       {
         numero: 17,
@@ -1091,7 +1158,7 @@ const MODULOS_DATA = {
       {
         numero: 18,
         titulo: "Aplicativos Utilitários",
-        atividade: "---",
+        atividade: "Ativando um alarme",
       },
       {
         numero: 19,
@@ -1101,12 +1168,12 @@ const MODULOS_DATA = {
       { 
         numero: 20, 
         titulo: "Uso do E-mail", 
-        atividade: "---" 
+        atividade: "Identificando sua conta de e-mail" 
       },
       {
         numero: 21,
         titulo: "Transportes por Aplicativos",
-        atividade: "Solicitando uma corrida",
+        atividade: "Solicitando uma corrida com a Uber",
       },
       {
         numero: 22,
@@ -1116,7 +1183,7 @@ const MODULOS_DATA = {
       {
         numero: 23,
         titulo: "Dicas de Segurança Digital",
-        atividade: "---",
+        atividade: "Criando senhas fortes",
       },
       {
         numero: 24,
@@ -1131,22 +1198,22 @@ const MODULOS_DATA = {
       {
         numero: 26,
         titulo: "Portal Gov.br",
-        atividade: "Perguntas sobre o Gov.br",
+        atividade: "Verdadeiro ou Falso sobre o GOV.BR",
       },
       {
         numero: 27,
         titulo: "Uso Consciente do Celular",
-        atividade: "---",
+        atividade: "Uso Consciente do Celular",
       },
       {
         numero: 28,
         titulo: "Preenchimento de formulários digitais",
-        atividade: "---",
+        atividade: "Praticando o uso de formulários",
       },
       {
         numero: 29,
         titulo: "Pesquisa de Satisfação",
-        atividade: "---",
+        atividade: "Pesquisa de Satisfação",
       },
     ],
     turmas: [
