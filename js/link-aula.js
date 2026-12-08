@@ -27,11 +27,13 @@ const INSTRUCTOR_DATA = [
         nome: "Desenvolvimento Cognitivo - Avançado",
         link: "https://meet.google.com/uyc-xcbz-gwh",
       },
-      { nome: "Redes Sociais",
-        link: "https://meet.google.com/uyc-xcbz-gwh" 
+      { 
+        nome: "Redes Sociais",
+        link: "https://meet.google.com/uyc-xcbz-gwh",
       },
-      { nome: "Empreendedorismo",
-        link: "https://meet.google.com/uyc-xcbz-gwh" 
+      { 
+        nome: "Empreendedorismo",
+        link: "https://meet.google.com/uyc-xcbz-gwh",
       },
     ],
   },
@@ -98,7 +100,7 @@ const INSTRUCTOR_DATA = [
         link: "https://meet.google.com/rew-wdpo-pop",
       },
       { nome: "Redes Sociais",
-        link: "https://meet.google.com/rew-wdpo-pop" 
+        link: "https://meet.google.com/rew-wdpo-pop",
       },
     ],
   },
@@ -107,7 +109,7 @@ const INSTRUCTOR_DATA = [
     modulos: [
       { 
         nome: "Crochê",
-        link: "https://meet.google.com/tqz-ngvb-hmp" 
+        link: "https://meet.google.com/tqz-ngvb-hmp",
       }
     ],
   },
@@ -116,7 +118,7 @@ const INSTRUCTOR_DATA = [
     modulos: [
       { 
         nome: "Bordado",
-        link: "https://meet.google.com/qqs-ezaf-sbi" 
+        link: "https://meet.google.com/qqs-ezaf-sbi",
       },
     ],
   },
@@ -140,7 +142,8 @@ const INSTRUCTOR_DATA = [
         link: "https://meet.google.com/zcp-srct-yeb",
       },
       { nome: "Redes Sociais",
-        link: "https://meet.google.com/zcp-srct-yeb" },
+        link: "https://meet.google.com/zcp-srct-yeb",
+      },
       {
         nome: "Educação Financeira",
         link: "https://meet.google.com/zcp-srct-yeb",
